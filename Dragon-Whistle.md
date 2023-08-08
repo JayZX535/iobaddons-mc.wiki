@@ -10,5 +10,3 @@ When the whistle is used or its command or species are changed, a message will a
 
 ## Crafting Recipe
 Two sticks, placed diagonally
-> ./
-> /.
