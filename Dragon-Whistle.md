@@ -9,4 +9,4 @@ When the whistle is used or its command or species are changed, a message will a
 * Range can only be configured via the config.  Please note that setting this value too high may cause lag when many entities are grouped together in the same place.  It defaults to 64 blocks.
 
 ## Crafting Recipe
-Two sticks, placed diagonally
+Two sticks, placed diagonally.
