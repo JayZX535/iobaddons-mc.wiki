@@ -1,6 +1,6 @@
 ## Version 1.0 (Minecraft Forge 1.18)- Initial Release
 * Added the Dragon Whistle, an item that allows commands to be issued remotely to dragons
- * Right click the whistle to issue its current command
+   * Right click the whistle to issue its current command
 
 -Left click the whistle on a block to cycle the currently selected command
 
