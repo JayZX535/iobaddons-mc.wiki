@@ -16,7 +16,7 @@ Advanced spawn customization was designed as a workaround to allow dragons to sp
 }
 ```
 - As many different spawn entries can be added to a biome's spawn list as desired, and likewise, as many biome entries can be added to the main list (though repeating biomes is not advised, as it could cause issues).  Both the main biome list and the spawn entry lists contained within are json arrays.
-- This example illustrates what a completed spawn file might look like:
+This example illustrates what a completed spawn file might look like:
 ```[
   {
     "biome": "minecraft:plains",
