@@ -3,8 +3,7 @@ Advanced spawn customization was designed as a workaround to allow dragons to sp
 ```
 {
     "biome": "modid:biomename",
-    "spawns": [
-    ]
+    "spawns": []
   }
 ```
 - The `"spawns"` entry accepts an array of spawn entries.  Each spawn entry contains four variables: the dragon's entity type (once again taken as a registry name, i.e. `"isleofberk:night_fury"`), the entry's spawn weight, the minimum pack size for the entry, and the maximum pack size for the entry.  All three numbers must be integers.  A spawn entry looks as follows:
