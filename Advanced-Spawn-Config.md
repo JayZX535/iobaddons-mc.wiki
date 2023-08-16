@@ -47,7 +47,7 @@ Advanced spawn customization was designed as a workaround to allow dragons to sp
   }
 ]
 ```
-* The above file would add entries to the plains as well as to the grove.  It would add an entry for stingers with a weight of 4 and a pack size of 2-4, and an entry for nadders with a weight of 8 and a pack size of 2-4 to the plains, along with an entry for light furies with a weight of 2 and a pack size of 1-2 to the grove.
+* The above file would add entries to the plains as well as to the grove.  It would add an entry for stingers with a weight of 4 and a pack size of 2-4 and an entry for nadders with a weight of 8 and a pack size of 2-4 to the plains, along with an entry for light furies with a weight of 2 and a pack size of 1-2 to the grove.
 * **NOTICE:** The advanced spawn system does  _not_ take effect by default, and must be enabled via the main config (go to `iobaddons-common.toml` and set the `use_ioba_spawns` setting to true).  This is to prevent accidental dragon overspawning, as the default spawn entries the mod generates are a 1:1 match with IoB's defaults.  Using both spawn systems at the same time won't necessarily _break_ anything, it just makes it more confusing.  You probably don't need to turn on the advanced system unless you're dealing with modded biomes, as the normal IoB config should be adequate in other cases.  If using the advanced spawn system, I recommend that you remove all spawn entries from the IoB config.
 
 ## Deactivating Default Isle of Berk Spawns
