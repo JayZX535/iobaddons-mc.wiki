@@ -1,3 +1,4 @@
+## Advanced Spawn Config
 Advanced spawn customization was designed as a workaround to allow dragons to spawn in modded biomes.  It makes use of a json system to add spawn entries to different biomes.  As such, entries must abide by json syntax.
 * To add spawns to a biome, you will need to create an entry for that biome.  Biomes are identified via their registry names (i.e. `"minecraft:plains"`, `"byg:coniferous_forest"`, etc.).  A biome entry looks as follows:
 ```
